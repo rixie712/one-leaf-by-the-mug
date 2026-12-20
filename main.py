@@ -1,4 +1,4 @@
-"""One houseplant line, first draft after Astra review.
+"""One houseplant line, revised after Astra review.
 
 Astra's leaf by the mug carried the whole surrender in one quiet detail, so the line stayed short and unexplained.
 """
